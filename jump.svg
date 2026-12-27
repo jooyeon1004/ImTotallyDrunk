@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 345" width="1080" height="345" role="img">
+<title>Player Y position by frame at gauge 79 and 80</title>
+<rect width="1080" height="345" fill="#131834" rx="18"/>
+<g font-family="Arial, sans-serif" fill="#e9eaff">
+<g transform="translate(12 0)">
+<text x="38" y="46" font-size="25" font-weight="bold" fill="#6ae8d5">Normal jump</text>
+<text x="480" y="46" text-anchor="end" fill="#c2cafa" font-size="18">Gauge 79</text>
+<text x="38" y="78" font-size="15" fill="#a5b2de">Y</text>
+<path d="M80 102h400" stroke="#48567b" /><text x="38" y="108" font-size="17">10</text>
+<path d="M80 186h400" stroke="#48567b" stroke-dasharray="3 5"/><text x="38" y="192" font-size="17">17</text>
+<path d="M80 270h400" stroke="#48567b" /><text x="38" y="276" font-size="17">24</text>
+<path d="M80 102v168" stroke="#343f66"/><text x="80" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">0</text>
+<path d="M180 102v168" stroke="#343f66"/><text x="180" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">4</text>
+<path d="M280 102v168" stroke="#343f66"/><text x="280" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">8</text>
+<path d="M380 102v168" stroke="#343f66"/><text x="380" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">12</text>
+<path d="M480 102v168" stroke="#343f66"/><text x="480" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">16</text>
+<text x="280" y="329" text-anchor="middle" fill="#b2bfe4" font-size="16">Frame</text>
+<polyline fill="none" stroke="#6ae8d5" stroke-width="3" points="80,270 105,234 130,207.60000000000002 155,190.79999999999998 180,183.60000000000002 205,186 230,198 255,219.60000000000002 280,250.79999999999998 305,270"/>
+<circle cx="80" cy="270" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="105" cy="234" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="130" cy="207.60000000000002" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="155" cy="190.79999999999998" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="180" cy="183.60000000000002" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="205" cy="186" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="230" cy="198" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="255" cy="219.60000000000002" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="280" cy="250.79999999999998" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<circle cx="305" cy="270" r="4.5" fill="#6ae8d5" stroke="#131834" stroke-width="1.5"/>
+<text x="180" y="164" text-anchor="middle" fill="#6ae8d5" font-weight="bold" font-size="18">16.8</text></g>
+<g transform="translate(536 0)">
+<text x="38" y="46" font-size="25" font-weight="bold" fill="#ffcd79">Inverted jump</text>
+<text x="480" y="46" text-anchor="end" fill="#c2cafa" font-size="18">Gauge 80</text>
+<text x="38" y="78" font-size="15" fill="#a5b2de">Y</text>
+<path d="M80 102h400" stroke="#48567b" /><text x="38" y="108" font-size="17">10</text>
+<path d="M80 186h400" stroke="#48567b" stroke-dasharray="3 5"/><text x="38" y="192" font-size="17">17</text>
+<path d="M80 270h400" stroke="#48567b" /><text x="38" y="276" font-size="17">24</text>
+<path d="M80 102v168" stroke="#343f66"/><text x="80" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">0</text>
+<path d="M180 102v168" stroke="#343f66"/><text x="180" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">4</text>
+<path d="M280 102v168" stroke="#343f66"/><text x="280" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">8</text>
+<path d="M380 102v168" stroke="#343f66"/><text x="380" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">12</text>
+<path d="M480 102v168" stroke="#343f66"/><text x="480" y="300" text-anchor="middle" fill="#b2bfe4" font-size="16">16</text>
+<text x="280" y="329" text-anchor="middle" fill="#b2bfe4" font-size="16">Frame</text>
+<polyline fill="none" stroke="#ffcd79" stroke-width="3" points="80,102 105,138 130,169.2 155,195.60000000000002 180,217.20000000000002 205,234 230,246 255,253.20000000000002 280,255.60000000000002 305,253.20000000000002 330,246 355,234 380,217.20000000000002 405,195.60000000000002 430,169.2 455,138 480,102"/>
+<circle cx="80" cy="102" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="105" cy="138" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="130" cy="169.2" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="155" cy="195.60000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="180" cy="217.20000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="205" cy="234" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="230" cy="246" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="255" cy="253.20000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="280" cy="255.60000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="305" cy="253.20000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="330" cy="246" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="355" cy="234" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="380" cy="217.20000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="405" cy="195.60000000000002" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="430" cy="169.2" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="455" cy="138" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<circle cx="480" cy="102" r="4.5" fill="#ffcd79" stroke="#131834" stroke-width="1.5"/>
+<text x="280" y="228" text-anchor="middle" fill="#ffcd79" font-weight="bold" font-size="18">22.8</text></g>
+<path d="M536 30V311" stroke="#384361"/>
+</g></svg>
