@@ -59,6 +59,6 @@ build\ImDrunk.exe
 
 ## 공개본 안내
 
-프로젝트 자료에 음원 파일이 없어 배경음과 파일 효과음은 포함하지 않았습니다. 점프할 때는 Windows의 `Beep`를 사용합니다. 순위 처리 개선, 빌드 스크립트와 자동 테스트는 GitHub 정리 과정에서 추가했습니다. [개발 기록에서 변경 사항 확인하기](./development.md)
+저작권 문제로 배경음과 파일 효과음은 포함하지 않았습니다. 점프할 때는 Windows의 `Beep`를 사용합니다. 순위 처리 개선, 빌드 스크립트와 자동 테스트는 GitHub 정리 과정에서 추가했습니다. [개발 기록에서 변경 사항 확인하기](./development.md)
 
 [Jooyeon's Lab](https://github.com/jooyeon1004) · [주연의 개발 블로그](https://jooyeonlog.tistory.com/)
